@@ -3,31 +3,56 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="google-site-verification" content="ahC6ifjUUyweB-SEzZmzfP97YMn35yX28X_8KmVZ37I" />
+  <meta name="description" content="منصة RAWAFID | روافد للخدمات العقارية والكراء والهندسة والحرف ومواد البناء والنقل اللوجيستي عبر 69 ولاية في الجزائر." />
+  <meta name="keywords" content="روافد للعقار, روافد للكراء, روافد للهندسة, روافد للحرف, روافد للخدمات, نقل لوجيستي, RAWAFID, روافد, عقارات الجزائر, شراء وبيع عقار, كراء شقق ومنازل, أراضي للبيع, محلات تجارية, مهندسون معماريون, مقاولات بناء, حرفيون, سباك, كهربائي, تبليط, مواد بناء, نقل بضائع, شاحنات نقل, النعامة, المشرية, 69 ولاية" />
+  <link rel="icon" href="https://drive.google.com/uc?export=view&id=1eir4UmCLeAkkxel5CAHX0xYDKUjXaysM" type="image/png" />
+  <link rel="apple-touch-icon" href="https://drive.google.com/uc?export=view&id=1eir4UmCLeAkkxel5CAHX0xYDKUjXaysM" />
+  <meta property="og:title" content="RAWAFID | روافد" />
+  <meta property="og:description" content="منصة RAWAFID | روافد للخدمات العقارية والكراء والهندسة والحرف ومواد البناء والنقل اللوجيستي عبر 69 ولاية في الجزائر." />
+  <meta property="og:image" content="https://drive.google.com/uc?export=view&id=1XItLZd78sSFq632pM_GMufOLDYjeyvIc" />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="RAWAFID | روافد" />
+  <meta name="twitter:description" content="منصة RAWAFID | روافد للخدمات العقارية والكراء والهندسة والحرف ومواد البناء والنقل اللوجيستي." />
+  <meta name="twitter:image" content="https://drive.google.com/uc?export=view&id=1XItLZd78sSFq632pM_GMufOLDYjeyvIc" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "RAWAFID | روافد",
+    "logo": "https://drive.google.com/uc?export=view&id=1XItLZd78sSFq632pM_GMufOLDYjeyvIc",
+    "image": "https://drive.google.com/uc?export=view&id=1XItLZd78sSFq632pM_GMufOLDYjeyvIc"
+  }
+  </script>
   <title>RAWAFID | روافد</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg: #eef2f6;
+      --bg: #eef2f7;
       --surface: #ffffff;
-      --surface-soft: #f8fafc;
+      --surface-soft: #f4f7fb;
       --ink: #0f172a;
-      --muted: #64748b;
-      --line: #dbe3ec;
-      --brand: #0f766e;
-      --brand-dark: #115e59;
-      --brand-light: #f0fdfa;
-      --accent: #d97706;
+      --muted: #5b6b82;
+      --line: #d4deea;
+      --brand: #1e3a5f;
+      --brand-dark: #0f2540;
+      --brand-light: #e8eef6;
+      --slate-blue: #475569;
+      --accent: #334e68;
+      --buy-green: #14532d;
+      --buy-green-dark: #0f3d21;
       --warn-bg: #fef3c7;
       --warn-ink: #b45309;
       --ok-bg: #dcfce7;
       --ok-ink: #15803d;
       --danger-bg: #fee2e2;
       --danger-ink: #b91c1c;
-      --shadow-sm: 0 4px 12px rgba(15, 23, 42, 0.05);
-      --shadow-md: 0 12px 28px rgba(15, 23, 42, 0.08);
-      --shadow-lg: 0 22px 48px rgba(15, 23, 42, 0.24);
+      --shadow-sm: 0 4px 12px rgba(15, 23, 42, 0.06);
+      --shadow-md: 0 12px 28px rgba(15, 23, 42, 0.10);
+      --shadow-lg: 0 22px 48px rgba(15, 23, 42, 0.26);
     }
 
     * {
@@ -45,8 +70,8 @@
 
     body {
       background:
-        radial-gradient(circle at 12% 8%, rgba(15, 118, 110, 0.08), transparent 36%),
-        radial-gradient(circle at 88% 18%, rgba(217, 119, 6, 0.06), transparent 34%),
+        radial-gradient(circle at 12% 8%, rgba(30, 58, 95, 0.09), transparent 38%),
+        radial-gradient(circle at 88% 18%, rgba(71, 85, 105, 0.07), transparent 36%),
         var(--bg);
       color: var(--ink);
       line-height: 1.65;
@@ -75,63 +100,61 @@
       height: 15px;
     }
 
-    /* أنيميشن جاري دخول */
-    @keyframes spin {
-      to { transform: rotate(360deg); }
+    /* أنيميشن دائري (Progress Bar دائري) للأزرار */
+    @keyframes rawafid-spin {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
     }
 
-    @keyframes pulseSoft {
-      0%, 100% { opacity: 0.7; transform: scale(0.98); }
-      50% { opacity: 1; transform: scale(1.03); }
+    @keyframes rawafid-pulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(0.985); }
+    }
+
+    /* أنيميشن احترافية للبطاقات والمنشورات والنوافذ */
+    @keyframes rawafid-card-enter {
+      0% {
+        opacity: 0;
+        transform: translateY(22px) scale(0.975);
+      }
+      100% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+    }
+
+    @keyframes rawafid-modal-in {
+      0% {
+        opacity: 0;
+        transform: translateY(16px) scale(0.96);
+      }
+      100% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+    }
+
+    @keyframes rawafid-fade-in {
+      0% { opacity: 0; transform: translateY(10px); }
+      100% { opacity: 1; transform: translateY(0); }
     }
 
     .btn-spinner {
-      width: 16px;
-      height: 16px;
+      width: 18px;
+      height: 18px;
       border: 2.5px solid rgba(255, 255, 255, 0.35);
       border-top-color: #ffffff;
       border-radius: 50%;
-      animation: spin 0.75s linear infinite;
       display: inline-block;
+      animation: rawafid-spin 0.72s linear infinite;
       flex-shrink: 0;
     }
 
-    .entering-overlay {
-      position: fixed;
-      inset: 0;
-      z-index: 120;
-      background: linear-gradient(135deg, rgba(9, 19, 34, 0.94) 0%, rgba(15, 23, 42, 0.95) 55%, rgba(17, 94, 89, 0.94) 100%);
-      backdrop-filter: blur(8px);
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      gap: 16px;
-      color: #ffffff;
-      padding: 20px;
-      text-align: center;
-    }
-
-    .entering-loader-ring {
-      width: 56px;
-      height: 56px;
-      border-radius: 50%;
-      border: 4px solid rgba(255, 255, 255, 0.18);
-      border-top-color: #2dd4bf;
-      border-right-color: #f59e0b;
-      animation: spin 0.85s linear infinite;
-    }
-
-    .entering-label {
-      font-size: 1.15rem;
-      font-weight: 800;
-      letter-spacing: 0.2px;
-      animation: pulseSoft 1.4s ease-in-out infinite;
-    }
-
-    .entering-sub {
-      font-size: 0.85rem;
-      color: rgba(255, 255, 255, 0.78);
+    .btn.is-loading {
+      position: relative;
+      pointer-events: none;
+      opacity: 0.92;
+      animation: rawafid-pulse 1.2s ease-in-out infinite;
     }
 
     /* بوابة الدخول */
@@ -141,7 +164,7 @@
       align-items: center;
       justify-content: center;
       padding: clamp(12px, 3vw, 24px);
-      background: linear-gradient(135deg, #091322 0%, #0f172a 50%, #115e59 100%);
+      background: linear-gradient(135deg, #091322 0%, #0f2540 50%, #334e68 100%);
     }
 
     .gate-card {
@@ -151,7 +174,8 @@
       border-radius: 22px;
       padding: clamp(16px, 4vw, 30px);
       border: 1px solid rgba(255, 255, 255, 0.65);
-      box-shadow: 0 28px 60px rgba(2, 6, 23, 0.42);
+      box-shadow: 0 28px 60px rgba(2, 6, 23, 0.45);
+      animation: rawafid-modal-in 0.48s cubic-bezier(0.22, 1, 0.36, 1) both;
     }
 
     .gate-header {
@@ -168,6 +192,122 @@
     .gate-header p {
       font-size: 0.92rem;
       color: var(--muted);
+    }
+
+    /* اللوغو الموسع أسفل تسجيل الدخول أو إنشاء حساب */
+    .gate-expanded-brand-footer {
+      margin-top: 20px;
+      padding: 16px 18px;
+      border-radius: 18px;
+      background: linear-gradient(135deg, #091322 0%, #0f2540 58%, #274c77 100%);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      color: #ffffff;
+      box-shadow: 0 14px 30px rgba(9, 19, 34, 0.24);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 10px;
+      animation: rawafid-fade-in 0.4s ease both;
+    }
+
+    .gate-expanded-brand-top {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      flex-wrap: wrap;
+      width: 100%;
+    }
+
+    .gate-expanded-logo-frame {
+      width: 74px;
+      height: 54px;
+      border-radius: 14px;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.26);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 6px;
+      flex-shrink: 0;
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.22);
+    }
+
+    .gate-expanded-logo-img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      border-radius: 9px;
+      display: block;
+    }
+
+    .gate-expanded-brand-text {
+      text-align: right;
+    }
+
+    .gate-expanded-brand-title {
+      font-size: 1.12rem;
+      font-weight: 800;
+      letter-spacing: 0.2px;
+      color: #ffffff;
+      line-height: 1.25;
+    }
+
+    .gate-expanded-brand-sub {
+      font-size: 0.79rem;
+      color: rgba(226, 232, 240, 0.9);
+      line-height: 1.4;
+    }
+
+    .gate-expanded-rights {
+      width: 100%;
+      padding-top: 10px;
+      border-top: 1px solid rgba(255, 255, 255, 0.16);
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: rgba(241, 245, 249, 0.94);
+      letter-spacing: 0.15px;
+    }
+
+    /* تذييل الحقوق الاحترافي للمنصة */
+    .platform-rights-footer {
+      margin-top: 28px;
+      padding: 16px 20px;
+      border-radius: 18px;
+      background: linear-gradient(120deg, rgba(15, 23, 42, 0.96) 0%, rgba(15, 37, 64, 0.96) 65%, rgba(51, 78, 104, 0.95) 100%);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      color: #ffffff;
+      box-shadow: var(--shadow-md);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      font-size: 0.83rem;
+      font-weight: 700;
+    }
+
+    .platform-rights-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .platform-rights-logo {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      object-fit: cover;
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      background: rgba(255, 255, 255, 0.14);
+      flex-shrink: 0;
+    }
+
+    .platform-rights-meta {
+      font-size: 0.77rem;
+      color: rgba(226, 232, 240, 0.88);
+      font-weight: 600;
     }
 
     .tabs-bar {
@@ -189,12 +329,18 @@
       font-weight: 700;
       color: var(--muted);
       cursor: pointer;
+      transition: all 0.22s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .tab-btn:hover {
+      color: var(--brand-dark);
+      transform: translateY(-1px);
     }
 
     .tab-btn.active {
       background: var(--surface);
       color: var(--brand-dark);
-      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.08);
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.10);
     }
 
     .grid-2 {
@@ -230,15 +376,73 @@
       font-size: 0.9rem;
       background: var(--surface);
       color: var(--ink);
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
     }
 
     input:focus, select:focus, textarea:focus {
       outline: none;
       border-color: var(--brand);
-      box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.15);
+      box-shadow: 0 0 0 3px rgba(30, 58, 95, 0.16);
     }
 
+    .consent-box {
+      background: var(--surface-soft);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 12px 14px;
+      margin-bottom: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .consent-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 0.84rem;
+      color: #1e293b;
+      line-height: 1.55;
+      cursor: pointer;
+      margin-bottom: 0;
+    }
+
+    .consent-row input[type="checkbox"] {
+      width: 18px;
+      height: 18px;
+      margin-top: 2px;
+      flex-shrink: 0;
+      accent-color: var(--brand);
+      cursor: pointer;
+    }
+
+    .policy-link-btn {
+      background: none;
+      border: none;
+      color: var(--brand-dark);
+      font-weight: 800;
+      text-decoration: underline;
+      cursor: pointer;
+      padding: 0 2px;
+      font-size: inherit;
+    }
+
+    .policy-error-msg {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--danger-ink);
+      background: var(--danger-bg);
+      border: 1px solid #fecaca;
+      border-radius: 10px;
+      padding: 7px 10px;
+      margin-top: 6px;
+      animation: rawafid-fade-in 0.25s ease both;
+    }
+
+    /* أنيميشن احترافي لكل الأزرار */
     .btn {
+      position: relative;
+      overflow: hidden;
       border: 1px solid var(--line);
       background: var(--surface);
       color: var(--ink);
@@ -251,17 +455,37 @@
       align-items: center;
       justify-content: center;
       gap: 8px;
-      transition: all 0.16s ease;
+      transition: transform 0.18s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.2s ease, background 0.2s ease, border-color 0.2s ease;
       max-width: 100%;
     }
 
+    .btn::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(120deg, transparent 20%, rgba(255, 255, 255, 0.28) 50%, transparent 80%);
+      transform: translateX(-120%);
+      transition: transform 0.55s ease;
+      pointer-events: none;
+    }
+
+    .btn:hover:not(:disabled)::after {
+      transform: translateX(120%);
+    }
+
+    .btn:active:not(:disabled) {
+      transform: translateY(0) scale(0.97);
+    }
+
     .btn:disabled {
-      opacity: 0.72;
+      opacity: 0.78;
       cursor: not-allowed;
     }
 
     .btn:hover:not(:disabled) {
-      background: var(--bg);
+      background: var(--surface-soft);
+      transform: translateY(-2px);
+      box-shadow: 0 6px 16px rgba(15, 37, 64, 0.12);
     }
 
     .btn-primary {
@@ -270,9 +494,26 @@
       color: #fff;
     }
 
+    .btn-primary:hover:not(:disabled) {
+      background: linear-gradient(135deg, #274c77 0%, var(--brand-dark) 100%);
+      box-shadow: 0 8px 20px rgba(15, 37, 64, 0.24);
+    }
+
+    /* زر الشراء باللون الأخضر الغامق كما طُلب */
+    .btn-buy {
+      background: linear-gradient(135deg, var(--buy-green) 0%, var(--buy-green-dark) 100%) !important;
+      border-color: var(--buy-green-dark) !important;
+      color: #ffffff !important;
+    }
+
+    .btn-buy:hover:not(:disabled) {
+      background: linear-gradient(135deg, #166534 0%, var(--buy-green-dark) 100%) !important;
+      box-shadow: 0 8px 20px rgba(15, 61, 33, 0.34) !important;
+    }
+
     .btn-soft {
       background: var(--brand-light);
-      border-color: #99f6e4;
+      border-color: #cbd5e1;
       color: var(--brand-dark);
     }
 
@@ -283,8 +524,8 @@
     }
 
     .btn-accent {
-      background: linear-gradient(135deg, #f59e0b 0%, var(--accent) 100%);
-      border-color: var(--accent);
+      background: linear-gradient(135deg, #475569 0%, #334155 100%);
+      border-color: #334155;
       color: #fff;
     }
 
@@ -309,10 +550,10 @@
     .floating-toolbar {
       pointer-events: auto;
       width: 100%;
-      background: linear-gradient(120deg, rgba(15, 23, 42, 0.97) 0%, rgba(17, 94, 89, 0.97) 75%, rgba(15, 118, 110, 0.96) 100%);
+      background: linear-gradient(120deg, rgba(15, 23, 42, 0.97) 0%, rgba(15, 37, 64, 0.97) 65%, rgba(51, 78, 104, 0.96) 100%);
       border: 1px solid rgba(255, 255, 255, 0.22);
       border-radius: 18px;
-      box-shadow: 0 14px 34px rgba(15, 23, 42, 0.26);
+      box-shadow: 0 14px 34px rgba(15, 23, 42, 0.28);
       color: #ffffff;
       overflow: hidden;
     }
@@ -345,6 +586,14 @@
       align-items: center;
       justify-content: center;
       flex-shrink: 0;
+      overflow: hidden;
+    }
+
+    .brand-logo-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
     }
 
     .brand-title-text {
@@ -368,12 +617,17 @@
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      transition: background 0.16s ease, transform 0.16s ease;
+      transition: background 0.18s ease, transform 0.18s ease;
       flex-shrink: 0;
     }
 
     .tb-icon-btn:hover {
       background: rgba(255, 255, 255, 0.26);
+      transform: translateY(-1px);
+    }
+
+    .tb-icon-btn:active {
+      transform: scale(0.95);
     }
 
     .tb-icon-btn.is-active {
@@ -390,6 +644,7 @@
       overflow-y: auto;
       overflow-x: hidden;
       padding: 14px 16px;
+      animation: rawafid-fade-in 0.25s cubic-bezier(0.22, 1, 0.36, 1) both;
     }
 
     .toolbar-icons-strip {
@@ -418,7 +673,7 @@
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      transition: all 0.16s ease;
+      transition: all 0.18s cubic-bezier(0.22, 1, 0.36, 1);
       flex-shrink: 0;
     }
 
@@ -426,7 +681,8 @@
     .expanded-tool-icon-btn.active {
       background: var(--brand-light);
       color: var(--brand-dark);
-      border-color: #99f6e4;
+      border-color: #94a3b8;
+      transform: translateY(-2px);
     }
 
     .toolbar-active-filter-bar {
@@ -457,6 +713,7 @@
       border: 1px solid #fde68a;
       color: var(--warn-ink);
       font-weight: 700;
+      animation: rawafid-fade-in 0.35s ease both;
     }
 
     .ordinary-feed-stream {
@@ -480,13 +737,26 @@
       flex-direction: column;
       justify-content: space-between;
       box-shadow: var(--shadow-sm);
-      transition: transform 0.16s ease, box-shadow 0.16s ease;
+      animation: rawafid-card-enter 0.48s cubic-bezier(0.22, 1, 0.36, 1) both;
+      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.28s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.28s ease;
+      will-change: transform, box-shadow;
     }
 
     .item-card:hover {
-      transform: translateY(-2px);
-      box-shadow: var(--shadow-md);
+      transform: translateY(-6px);
+      box-shadow: 0 18px 34px rgba(15, 23, 42, 0.14);
+      border-color: #b6c6d9;
     }
+
+    .item-card:nth-child(1) { animation-delay: 0.03s; }
+    .item-card:nth-child(2) { animation-delay: 0.07s; }
+    .item-card:nth-child(3) { animation-delay: 0.11s; }
+    .item-card:nth-child(4) { animation-delay: 0.15s; }
+    .item-card:nth-child(5) { animation-delay: 0.19s; }
+    .item-card:nth-child(6) { animation-delay: 0.23s; }
+    .item-card:nth-child(7) { animation-delay: 0.27s; }
+    .item-card:nth-child(8) { animation-delay: 0.31s; }
+    .item-card:nth-child(n+9) { animation-delay: 0.35s; }
 
     .item-photo {
       width: 100%;
@@ -495,6 +765,12 @@
       display: block;
       background: #e2e8f0;
       cursor: pointer;
+      transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1), filter 0.3s ease;
+    }
+
+    .item-card:hover .item-photo {
+      transform: scale(1.045);
+      filter: contrast(1.03);
     }
 
     .item-body {
@@ -517,11 +793,17 @@
       font-weight: 800;
       margin-bottom: 5px;
       cursor: pointer;
+      color: var(--brand-dark);
+      transition: color 0.2s ease;
+    }
+
+    .item-title:hover {
+      color: var(--buy-green);
     }
 
     .item-desc {
       font-size: 0.86rem;
-      color: #475569;
+      color: var(--slate-blue);
       margin-bottom: 10px;
     }
 
@@ -540,12 +822,18 @@
       color: #334155;
       padding: 2px 8px;
       border-radius: 8px;
+      transition: transform 0.18s ease, border-color 0.18s ease;
     }
 
+    .item-card:hover .spec-tag {
+      border-color: #cbd5e1;
+    }
+
+    /* المبلغ باللون الأخضر الغامق كما طُلب */
     .item-price {
       font-weight: 800;
-      color: var(--brand-dark);
-      font-size: 0.98rem;
+      color: var(--buy-green-dark);
+      font-size: 1.04rem;
     }
 
     .item-footer-meta {
@@ -573,10 +861,11 @@
     }
 
     .smart-panel {
-      background: linear-gradient(135deg, #f0fdfa 0%, #fffbeb 100%);
-      border: 1px solid #99f6e4;
+      background: linear-gradient(135deg, #e8eef6 0%, #f8fafc 100%);
+      border: 1px solid #cbd5e1;
       border-radius: 18px;
       padding: clamp(14px, 3vw, 20px);
+      animation: rawafid-fade-in 0.4s ease both;
     }
 
     .post-deal-btns {
@@ -593,6 +882,7 @@
       padding: clamp(14px, 3.5vw, 24px);
       margin-bottom: 20px;
       box-shadow: var(--shadow-sm);
+      animation: rawafid-card-enter 0.42s cubic-bezier(0.22, 1, 0.36, 1) both;
     }
 
     .profile-hero {
@@ -602,7 +892,7 @@
       flex-wrap: wrap;
       gap: 14px;
       background: linear-gradient(135deg, var(--brand-light) 0%, var(--surface-soft) 100%);
-      border: 1px solid #99f6e4;
+      border: 1px solid #cbd5e1;
       border-radius: 18px;
       padding: 16px;
       margin-bottom: 16px;
@@ -635,6 +925,12 @@
       border: 1px solid var(--line);
       border-radius: 12px;
       padding: 10px 12px;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .info-chip:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-sm);
     }
 
     .info-chip span {
@@ -667,12 +963,18 @@
       font-size: 0.84rem;
       font-weight: 700;
       cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .sec-tab-btn:hover {
+      transform: translateY(-1px);
+      border-color: #94a3b8;
     }
 
     .sec-tab-btn.active {
       background: var(--brand-light);
       color: var(--brand-dark);
-      border-color: #99f6e4;
+      border-color: #94a3b8;
     }
 
     .profile-section-card {
@@ -681,6 +983,7 @@
       border-radius: 16px;
       padding: 16px;
       margin-bottom: 16px;
+      animation: rawafid-fade-in 0.35s ease both;
     }
 
     .profile-section-head {
@@ -739,6 +1042,7 @@
       justify-content: center;
       padding: 14px;
       overflow-y: auto;
+      animation: rawafid-fade-in 0.2s ease both;
     }
 
     .modal-card {
@@ -751,6 +1055,7 @@
       border: 1px solid var(--line);
       padding: clamp(16px, 3vw, 24px);
       box-shadow: var(--shadow-lg);
+      animation: rawafid-modal-in 0.3s cubic-bezier(0.22, 1, 0.36, 1) both;
     }
 
     .modal-head {
@@ -773,6 +1078,27 @@
       border-top: 1px solid var(--line);
     }
 
+    .policy-content {
+      font-size: 0.88rem;
+      color: #334155;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .policy-content h4 {
+      color: var(--brand-dark);
+      font-size: 0.96rem;
+      margin-bottom: 2px;
+    }
+
+    .policy-content ul {
+      padding-right: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
     .choice-grid {
       display: grid;
       grid-template-columns: repeat(auto-fill, minmax(min(100%, 155px), 1fr));
@@ -789,6 +1115,12 @@
       font-weight: 700;
       cursor: pointer;
       text-align: center;
+      transition: all 0.18s ease;
+    }
+
+    .choice-option-btn:hover {
+      transform: translateY(-1px);
+      border-color: var(--brand);
     }
 
     .choice-option-btn.selected {
@@ -803,24 +1135,18 @@
       left: 18px;
       max-width: calc(100vw - 36px);
       z-index: 95;
-      background: var(--ink);
+      background: var(--brand-dark);
       color: #fff;
       padding: 10px 16px;
       border-radius: 12px;
       font-weight: 700;
       font-size: 0.86rem;
-      box-shadow: 0 12px 28px rgba(15, 23, 42, 0.28);
+      box-shadow: 0 12px 28px rgba(15, 23, 42, 0.30);
+      animation: rawafid-modal-in 0.25s cubic-bezier(0.22, 1, 0.36, 1) both;
     }
   </style>
 </head>
 <body>
-
-  <!-- أنيميشن شاشة جاري دخول -->
-  <div id="enteringOverlay" class="entering-overlay hidden" role="status" aria-live="polite">
-    <div class="entering-loader-ring"></div>
-    <div id="enteringLabel" class="entering-label">جاري دخول...</div>
-    <div id="enteringSub" class="entering-sub">يرجى الانتظار لحظات</div>
-  </div>
 
   <!-- بوابة الدخول -->
   <section id="authGate" class="gate-screen">
@@ -838,16 +1164,37 @@
       <form id="loginForm" onsubmit="handleLogin(event)">
         <div class="field">
           <label>البريد الإلكتروني أو رقم الهاتف الجزائري</label>
-          <input type="text" id="loginId" required placeholder="مثال: user@rawafid.dz أو 0550000002" />
+          <input type="text" id="loginId" required placeholder="مثال: user@rawafid.dz أو 0550000002" oninput="clearLoginInputError()" />
+          <div id="loginEmailError" class="policy-error-msg hidden"></div>
         </div>
         <div class="field">
           <label>كلمة المرور</label>
-          <input type="password" id="loginPass" required placeholder="••••••••" />
+          <input type="password" id="loginPass" required placeholder="••••••••" oninput="clearLoginInputError()" />
         </div>
-        <button type="submit" id="loginSubmitBtn" class="btn btn-primary" style="width: 100%;">
-          <span id="loginBtnSpinner" class="btn-spinner hidden"></span>
-          <span id="loginBtnText">دخول إلى المنصة</span>
-        </button>
+
+        <div class="consent-box">
+          <label class="consent-row" for="loginPrivacyConsent">
+            <input type="checkbox" id="loginPrivacyConsent" onchange="clearPolicyError('login')" />
+            <span>
+              أوافق على
+              <button type="button" class="policy-link-btn" onclick="openPolicyModal('privacy', 'login')">سياسة الخصوصية</button>
+              وحماية البيانات الشخصية في منصة روافد.
+            </span>
+          </label>
+          <label class="consent-row" for="loginTermsConsent">
+            <input type="checkbox" id="loginTermsConsent" onchange="clearPolicyError('login')" />
+            <span>
+              أوافق على
+              <button type="button" class="policy-link-btn" onclick="openPolicyModal('terms', 'login')">شروط الاستخدام وإخلاء المسؤولية</button>
+              قبل تسجيل الدخول.
+            </span>
+          </label>
+          <div id="loginPolicyError" class="policy-error-msg hidden">
+            يرجى قراءة والموافقة على سياسة الخصوصية وشروط الاستخدام قبل تسجيل الدخول.
+          </div>
+        </div>
+
+        <button type="submit" id="loginSubmitBtn" class="btn btn-primary" style="width: 100%;">دخول إلى المنصة</button>
       </form>
 
       <form id="registerForm" class="hidden" onsubmit="handleRegister(event)">
@@ -895,19 +1242,49 @@
           </div>
         </div>
         <div id="regExtraBox" class="field"></div>
-        <button type="submit" id="registerSubmitBtn" class="btn btn-primary" style="width: 100%;">
-          <span id="registerBtnSpinner" class="btn-spinner hidden"></span>
-          <span id="registerBtnText">إنشاء الحساب</span>
-        </button>
+
+        <div class="consent-box">
+          <label class="consent-row" for="regPrivacyConsent">
+            <input type="checkbox" id="regPrivacyConsent" onchange="clearPolicyError('register')" />
+            <span>
+              أوافق على
+              <button type="button" class="policy-link-btn" onclick="openPolicyModal('privacy', 'register')">سياسة الخصوصية</button>
+              ومعالجة بيانات الحساب والولاية والبلدية لتقديم خدمات المنصة.
+            </span>
+          </label>
+          <label class="consent-row" for="regTermsConsent">
+            <input type="checkbox" id="regTermsConsent" onchange="clearPolicyError('register')" />
+            <span>
+              أوافق على
+              <button type="button" class="policy-link-btn" onclick="openPolicyModal('terms', 'register')">شروط الاستخدام</button>
+              وأتعهد بصحة المعلومات والإعلانات المنشورة.
+            </span>
+          </label>
+          <div id="regPolicyError" class="policy-error-msg hidden">
+            يرجى الموافقة على سياسة الخصوصية وشروط الاستخدام لإتمام إنشاء الحساب.
+          </div>
+        </div>
+
+        <button type="submit" id="registerSubmitBtn" class="btn btn-primary" style="width: 100%;">إنشاء الحساب</button>
       </form>
 
-      <div style="margin-top: 16px; padding-top: 14px; border-top: 1px dashed var(--line); display: flex; gap: 6px; flex-wrap: wrap;">
-        <button type="button" class="btn btn-sm" onclick="quickLogin('user@rawafid.dz')">مستخدم عادي</button>
-        <button type="button" class="btn btn-sm" onclick="quickLogin('pro@rawafid.dz')">مقدم خدمة</button>
-        <button type="button" class="btn btn-sm" onclick="quickLogin('company@rawafid.dz')">شركة / مؤسسة</button>
-        <button type="button" class="btn btn-sm" onclick="quickLogin('merchant@rawafid.dz')">تاجر</button>
-        <button type="button" class="btn btn-sm" onclick="quickLogin('carrier@rawafid.dz')">ناقل</button>
-        <button type="button" class="btn btn-accent btn-sm" onclick="quickLogin('admin@rawafid.dz')">المدير (Admin)</button>
+      <!-- اللوغو الموسع أسفل تسجيل الدخول أو إنشاء حساب -->
+      <div class="gate-expanded-brand-footer" aria-label="هوية منصة روافد">
+        <div class="gate-expanded-brand-top">
+          <div class="gate-expanded-logo-frame">
+            <img
+              src="https://drive.google.com/uc?export=view&id=1XItLZd78sSFq632pM_GMufOLDYjeyvIc"
+              alt="لوغو RAWAFID | روافد"
+              class="gate-expanded-logo-img"
+              onerror="this.src='https://drive.google.com/uc?export=view&id=1eir4UmCLeAkkxel5CAHX0xYDKUjXaysM';"
+            />
+          </div>
+          <div class="gate-expanded-brand-text">
+            <div class="gate-expanded-brand-title">RAWAFID | روافد</div>
+            <div class="gate-expanded-brand-sub">منظومة العقار، الكراء، الهندسة، الحرف، مواد البناء والنقل اللوجيستي — 69 ولاية</div>
+          </div>
+        </div>
+        <div class="gate-expanded-rights">جميع الحقوق محفوظة روافد-rawafid©2026</div>
       </div>
     </div>
   </section>
@@ -921,7 +1298,13 @@
         <div class="toolbar-compact-row">
           <div class="toolbar-brand-cluster">
             <span class="brand-mark-box" aria-hidden="true">
-              <svg class="svg-ico" viewBox="0 0 24 24"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+              <img
+                src="https://drive.google.com/uc?export=view&id=1eir4UmCLeAkkxel5CAHX0xYDKUjXaysM"
+                alt="لوغو روافد"
+                class="brand-logo-img"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-flex';"
+              />
+              <svg class="svg-ico" style="display:none;" viewBox="0 0 24 24"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
             </span>
             <span class="brand-title-text" onclick="goHomeFeed()">روافد</span>
             <button
@@ -1036,6 +1419,7 @@
         <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-bottom:14px;">
           <h2 style="font-size:1.18rem; font-weight:800;">الحساب الشخصي</h2>
           <div style="display:flex; gap:8px; flex-wrap:wrap;">
+            <button type="button" class="btn btn-sm" onclick="openPolicyModal('privacy')">سياسة الخصوصية</button>
             <button
               type="button"
               class="btn btn-sm"
@@ -1051,7 +1435,7 @@
 
         <div class="profile-hero">
           <div class="profile-identity">
-            <img id="accountAvatarImg" class="profile-avatar" src="https://ui-avatars.com/api/?name=User&background=0f766e&color=ffffff&bold=true" alt="الصورة الشخصية" />
+            <img id="accountAvatarImg" class="profile-avatar" src="https://ui-avatars.com/api/?name=User&background=1e3a5f&color=ffffff&bold=true" alt="الصورة الشخصية" />
             <div>
               <h3 id="accountHeroName" style="font-size:1.12rem; font-weight:800;"></h3>
               <p id="accountHeroSub" style="font-size:0.84rem; color:var(--muted);"></p>
@@ -1224,6 +1608,7 @@
                 <th>الاسم واللقب</th>
                 <th>نوع الحساب</th>
                 <th>الولاية والبلدية</th>
+                <th>الموافقة على السياسات</th>
                 <th>الحالة</th>
               </tr>
             </thead>
@@ -1231,7 +1616,59 @@
           </table>
         </div>
       </section>
+
+      <!-- تذييل الحقوق الاحترافي داخل المنصة -->
+      <footer class="platform-rights-footer" aria-label="حقوق الملكية لمنصة روافد">
+        <div class="platform-rights-brand">
+          <img
+            src="https://drive.google.com/uc?export=view&id=1eir4UmCLeAkkxel5CAHX0xYDKUjXaysM"
+            alt="لوغو روافد"
+            class="platform-rights-logo"
+            onerror="this.style.display='none';"
+          />
+          <div>
+            <div>جميع الحقوق محفوظة روافد-rawafid©2026</div>
+            <div class="platform-rights-meta">RAWAFID | روافد — الخدمات العقارية واللوجستية (69 ولاية)</div>
+          </div>
+        </div>
+        <button type="button" class="btn btn-sm" style="background:rgba(255,255,255,0.14); color:#fff; border-color:rgba(255,255,255,0.24);" onclick="openPolicyModal('privacy')">سياسة الخصوصية والشروط</button>
+      </footer>
     </main>
+  </div>
+
+  <!-- نافذة سياسات الخصوصية وشروط الاستخدام -->
+  <div id="policyModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" style="z-index:96;" aria-labelledby="policyModalTitle">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h3 id="policyModalTitle" style="font-size:1.08rem; font-weight:800; color:var(--brand-dark);">سياسة الخصوصية وشروط الاستخدام</h3>
+        <button type="button" class="btn btn-sm" onclick="closePolicyModal()">إغلاق</button>
+      </div>
+
+      <div id="policyModalBody" class="policy-content">
+        <h4>1. جمع البيانات واستخدامها</h4>
+        <p>تجمع منصة <strong>RAWAFID | روافد</strong> البيانات الضرورية لإدارة الحساب وربط المستخدمين بالخدمات العقارية واللوجستية حسب الولاية والبلدية (69 ولاية).</p>
+        <ul>
+          <li>بيانات الهوية والتواصل: الاسم، البريد الإلكتروني، رقم الهاتف، ونوع الحساب.</li>
+          <li>بيانات الموقع: الولاية والبلدية لعرض الإعلانات والمقترحات المحلية.</li>
+          <li>بيانات النشاط: الإعلانات المنشورة، المحفوظات، والاستفسارات المرسلة.</li>
+        </ul>
+
+        <h4>2. حماية البيانات والمصادقة</h4>
+        <p>تعتمد المنصة على خدمات المصادقة وتخزين الملفات السحابية، ولا يتم بيع بياناتك الشخصية لأطراف ثالثة لأغراض إعلانية خارجية.</p>
+
+        <h4>3. شروط الاستخدام والمسؤولية</h4>
+        <ul>
+          <li>يتحمل المستخدم مسؤولية صحة المعلومات والوثائق والصور الخاصة بالعقارات أو الخدمات المنشورة.</li>
+          <li>يُمنع نشر محتوى مضلل أو مخالف للقوانين المعمول بها في الجزائر.</li>
+          <li>تُعد المنصة وسيطاً تعريفياً وتنظيمياً، وتتم المعاينات والاتفاقات النهائية بين الأطراف المعنية.</li>
+        </ul>
+      </div>
+
+      <div class="modal-foot">
+        <button type="button" class="btn btn-sm" onclick="closePolicyModal()">إغلاق</button>
+        <button type="button" id="policyAcceptBtn" class="btn btn-primary btn-sm hidden" onclick="acceptPolicyFromModal()">أوافق على السياسات</button>
+      </div>
+    </div>
   </div>
 
   <!-- نافذة منبثقة للبحث والتصفية -->
@@ -1324,6 +1761,15 @@
         <div class="field">
           <label>معلومات الحساب</label>
           <input type="text" id="editAccExtra" />
+        </div>
+        <div class="consent-box">
+          <label class="consent-row" for="editAccPolicyConsent">
+            <input type="checkbox" id="editAccPolicyConsent" required />
+            <span>
+              أؤكد موافقتي المستمرة على
+              <button type="button" class="policy-link-btn" onclick="openPolicyModal('privacy')">سياسة الخصوصية وشروط الاستخدام</button>.
+            </span>
+          </label>
         </div>
         <div class="modal-foot">
           <button type="button" class="btn" onclick="closeAccountSettingsModal()">إلغاء</button>
@@ -1439,6 +1885,7 @@
       doc,
       setDoc,
       getDoc,
+      deleteDoc,
       collection,
       getDocs,
       query,
@@ -1477,11 +1924,13 @@
         uid,
         createdAt: new Date().toISOString()
       };
-      await setDoc(doc(db, "users", uid), userDoc);
+      try {
+        await setDoc(doc(db, "users", uid), userDoc);
+      } catch (_) {}
       return userDoc;
     };
 
-    window.firebaseAuthLogin = async function(identifier, password) {
+    window.firebaseAuthLogin = async function(identifier, password, consentMeta) {
       let email = identifier.trim();
       if (!email.includes("@")) {
         try {
@@ -1489,9 +1938,28 @@
           const snap = await getDocs(q);
           if (!snap.empty) {
             email = snap.docs[0].data().email || email;
+          } else {
+            const notFoundErr = new Error(" خطأ في البريد الالكتروني او كلمة المرور .");
+            notFoundErr.code = "auth/user-not-found";
+            throw notFoundErr;
           }
-        } catch (_) {}
+        } catch (err) {
+          if (err && err.code === "auth/user-not-found") throw err;
+        }
+      } else {
+        try {
+          const qEmail = query(collection(db, "users"), where("email", "==", email));
+          const emailSnap = await getDocs(qEmail);
+          if (emailSnap.empty) {
+            const notFoundErr = new Error("خطأ في البريد الالكتروني او كلمة المرور.");
+            notFoundErr.code = "auth/user-not-found";
+            throw notFoundErr;
+          }
+        } catch (err) {
+          if (err && err.code === "auth/user-not-found") throw err;
+        }
       }
+
       const cred = await signInWithEmailAndPassword(auth, email, password);
       const uid = cred.user.uid;
       const docRef = doc(db, "users", uid);
@@ -1501,31 +1969,83 @@
       } catch (_) {}
 
       if (docSnap && docSnap.exists()) {
-        return { uid, ...docSnap.data() };
+        const merged = { uid, ...docSnap.data(), ...consentMeta };
+        try {
+          await setDoc(docRef, consentMeta, { merge: true });
+        } catch (_) {}
+        return merged;
       }
-      const fallback = {
-        uid,
-        name: cred.user.displayName || email.split("@")[0],
-        email: cred.user.email || email,
-        phone: "",
-        gender: "ذكر",
-        roleType: "مستخدم عادي",
-        wilaya: "45- النعامة",
-        commune: "المشرية",
-        extra: "حساب Firebase",
-        photo: "",
-        role: "user",
-        status: "مفعل"
-      };
+
       try {
-        await setDoc(docRef, fallback);
+        await fbSignOut(auth);
       } catch (_) {}
-      return fallback;
+      const notFoundErr = new Error("خطأ في البريد الالكتروني او كلمة المرور.");
+      notFoundErr.code = "auth/user-not-found";
+      throw notFoundErr;
     };
 
     window.firebaseSaveUserProfile = async function(uid, partialData) {
       if (!uid) return;
       await setDoc(doc(db, "users", uid), partialData, { merge: true });
+    };
+
+    /* === إضافات حفظ واسترجاع أنشطة الحساب والمنشورات داخل Firebase دون حذف أي ميزة === */
+    window.firebaseSaveUserActivity = async function(uid, activityData) {
+      if (!uid) return;
+      try {
+        await setDoc(doc(db, "users", uid), {
+          savedPosts: activityData.savedPosts || [],
+          inquiries: activityData.inquiries || [],
+          transactions: activityData.transactions || [],
+          updatedActivityAt: new Date().toISOString()
+        }, { merge: true });
+      } catch (_) {}
+    };
+
+    window.firebaseLoadUserActivity = async function(uid) {
+      if (!uid) return null;
+      try {
+        const snap = await getDoc(doc(db, "users", uid));
+        if (snap.exists()) {
+          const d = snap.data();
+          return {
+            savedPosts: Array.isArray(d.savedPosts) ? d.savedPosts : [],
+            inquiries: Array.isArray(d.inquiries) ? d.inquiries : [],
+            transactions: Array.isArray(d.transactions) ? d.transactions : []
+          };
+        }
+      } catch (_) {}
+      return null;
+    };
+
+    window.firebaseSaveListing = async function(listing) {
+      if (!listing || !listing.id) return;
+      try {
+        await setDoc(doc(db, "listings", String(listing.id)), {
+          ...listing,
+          updatedAt: new Date().toISOString()
+        }, { merge: true });
+      } catch (_) {}
+    };
+
+    window.firebaseDeleteListing = async function(listingId) {
+      if (!listingId) return;
+      try {
+        await deleteDoc(doc(db, "listings", String(listingId)));
+      } catch (_) {}
+    };
+
+    window.firebaseLoadListings = async function() {
+      try {
+        const snap = await getDocs(collection(db, "listings"));
+        const list = [];
+        snap.forEach(d => {
+          list.push(d.data());
+        });
+        return list;
+      } catch (_) {
+        return [];
+      }
     };
 
     window.firebaseSignOut = async function() {
@@ -1534,11 +2054,8 @@
       } catch (_) {}
     };
 
-    window.__firebaseReady = true;
-    window.dispatchEvent(new Event("firebase:ready"));
-
     onAuthStateChanged(auth, async (fbUser) => {
-      if (fbUser && !window.__manualAuthAction && !window.__authBusy) {
+      if (fbUser && !window.__manualAuthAction) {
         try {
           const snap = await getDoc(doc(db, "users", fbUser.uid));
           const data = snap.exists() ? snap.data() : {
@@ -1563,6 +2080,8 @@
   </script>
 
   <script>
+    const WEB3FORMS_ACCESS_KEY = "76d48590-8e67-4329-9758-670b163e9573";
+
     const WILAYAS_DATA = [
       { wilaya: "01- أدرار", communes: ["أدرار", "رقان", "أولف", "زاوية كنتة", "تيمقتن", "فنوغيل", "تسابيت", "تمنطيط", "بودة", "سالي"] },
       { wilaya: "02- الشلف", communes: ["الشلف", "تنس", "وادي الفضة", "بوقادير", "أبو الحسن", "أولاد فارس", "الكريمية", "الزبوجة", "بني حواء", "المرسى"] },
@@ -1643,7 +2162,7 @@
       materials: "https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcSqZJ_HV6CJIl1Mq93MOhkC9AjG_uIcG6B92pfe_gvsimDpGVRr7HJPO3VEf49yOow9JeAdn3qd_l-iseU",
       contractor: "https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcTZ0kTOm4HB5zkG-WPs3vgwXB3G8Y5hAhkb-vTdqw4FyCF2ZtKmLDkCzumSkFnRvbOF06TxUy0DOy2JW-M",
       tiler: "https://www.celotech.com/wp-content/uploads/2023/09/cement-tile-adhesive-scaled.webp",
-      plumber: "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcRtMZfqmnNm1zZ7LXZrbN0RwmNL1f6DW_0oiiQnM4OOPeizAh-j-Q_-l-iq77E-hAP1izOeo0WgkSgtAaU",
+      plumber: "https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcRtMZfqmnNm1zZ7LXZrbN0RwmNL1f6DW_0oiiQnM4OOPeizAh-j-Q_-l-iq77E-hAP1izOeo0WgkSgtAaU",
       electrician: "https://encrypted-tbn1.gstatic.com/licensed-image?q=tbn:ANd9GcRbmRHbR4i83t3xUJeX7rvSdE9UifUhgqbQEt5Ows3CES2sV7BfcDsZk5ZggrtKb1jX8sVQyvmdqy7vrbk",
       logistics: "https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcTVv4JiFpwSxnJGYrf8YwDkAtqGCBf9QxufMzj8McmM6DguBFF2f86Jf5DPL0Wz1n0689aeEoolyOs0w8A",
       cargoTransport: "https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcTVv4JiFpwSxnJGYrf8YwDkAtqGCBf9QxufMzj8McmM6DguBFF2f86Jf5DPL0Wz1n0689aeEoolyOs0w8A"
@@ -1670,6 +2189,7 @@
       toolbarOpen: false,
       lastActionTrigger: null,
       postDealFilter: "all",
+      policyContextForm: null,
       activeFilter: {
         category: "الكل",
         dealType: "الكل",
@@ -1683,12 +2203,12 @@
         commune: ""
       },
       users: [
-        { id: 1, name: "إدارة RAWAFID", email: "admin@rawafid.dz", phone: "0550000001", pass: "admin", gender: "ذكر", roleType: "إدارة", wilaya: "16- الجزائر", commune: "الجزائر الوسطى", extra: "إدارة عامة", photo: "", role: "admin", status: "مفعل" },
-        { id: 2, name: "خالد بصري", email: "user@rawafid.dz", phone: "0550000002", pass: "123", gender: "ذكر", roleType: "مستخدم عادي", wilaya: "45- النعامة", commune: "المشرية", extra: "حساب مستخدم عادي", photo: "", role: "user", status: "مفعل" },
-        { id: 3, name: "م. طارق بن عمار", email: "pro@rawafid.dz", phone: "0550000003", pass: "123", gender: "ذكر", roleType: "مقدم خدمة", wilaya: "45- النعامة", commune: "المشرية", extra: "مهندس معماري وحرفي بناء", photo: "", role: "user", status: "مفعل" },
-        { id: 4, name: "شركة الهضاب للإنشاء", email: "company@rawafid.dz", phone: "0550000004", pass: "123", gender: "ذكر", roleType: "شركة أو مؤسسة", wilaya: "45- النعامة", commune: "المشرية", extra: "مؤسسة بناء وأشغال", photo: "", role: "user", status: "مفعل" },
-        { id: 5, name: "متجر الوفاق لمواد البناء", email: "merchant@rawafid.dz", phone: "0550000005", pass: "123", gender: "ذكر", roleType: "تاجر", wilaya: "45- النعامة", commune: "المشرية", extra: "تجارة مواد البناء والتجهيزات", photo: "", role: "user", status: "مفعل" },
-        { id: 6, name: "نقل السريع للوجستيك", email: "carrier@rawafid.dz", phone: "0550000006", pass: "123", gender: "ذكر", roleType: "ناقل", wilaya: "45- النعامة", commune: "المشرية", extra: "شاحنات نقل البضائع ومواد البناء", photo: "", role: "user", status: "مفعل" }
+        { id: 1, name: "إدارة RAWAFID", email: "admin@rawafid.dz", phone: "0550000001", pass: "admin", gender: "ذكر", roleType: "إدارة", wilaya: "16- الجزائر", commune: "الجزائر الوسطى", extra: "إدارة عامة", photo: "", role: "admin", status: "مفعل", policyAccepted: true },
+        { id: 2, name: "خالد بصري", email: "user@rawafid.dz", phone: "0550000002", pass: "123", gender: "ذكر", roleType: "مستخدم عادي", wilaya: "45- النعامة", commune: "المشرية", extra: "حساب مستخدم عادي", photo: "", role: "user", status: "مفعل", policyAccepted: true },
+        { id: 3, name: "م. طارق بن عمار", email: "pro@rawafid.dz", phone: "0550000003", pass: "123", gender: "ذكر", roleType: "مقدم خدمة", wilaya: "45- النعامة", commune: "المشرية", extra: "مهندس معماري وحرفي بناء", photo: "", role: "user", status: "مفعل", policyAccepted: true },
+        { id: 4, name: "شركة الهضاب للإنشاء", email: "company@rawafid.dz", phone: "0550000004", pass: "123", gender: "ذكر", roleType: "شركة أو مؤسسة", wilaya: "45- النعامة", commune: "المشرية", extra: "مؤسسة بناء وأشغال", photo: "", role: "user", status: "مفعل", policyAccepted: true },
+        { id: 5, name: "متجر الوفاق لمواد البناء", email: "merchant@rawafid.dz", phone: "0550000005", pass: "123", gender: "ذكر", roleType: "تاجر", wilaya: "45- النعامة", commune: "المشرية", extra: "تجارة مواد البناء والتجهيزات", photo: "", role: "user", status: "مفعل", policyAccepted: true },
+        { id: 6, name: "نقل السريع للوجستيك", email: "carrier@rawafid.dz", phone: "0550000006", pass: "123", gender: "ذكر", roleType: "ناقل", wilaya: "45- النعامة", commune: "المشرية", extra: "شاحنات نقل البضائع ومواد البناء", photo: "", role: "user", status: "مفعل", policyAccepted: true }
       ],
       listings: [
         {
@@ -1928,6 +2448,93 @@
       inquiries: []
     };
 
+    function getUserKey(u) {
+      return u ? (u.uid || u.id) : null;
+    }
+
+    async function syncActivityToFirebase() {
+      const u = app.user;
+      if (!u || !u.uid || typeof window.firebaseSaveUserActivity !== "function") return;
+      const myKey = getUserKey(u);
+      const userSaved = app.savedPosts.filter(s => s.userId === myKey || s.userId === u.id);
+      const userInquiries = app.inquiries.filter(i => i.userId === myKey || i.userId === u.id);
+      const userTransactions = app.transactions.filter(t => t.buyerId === myKey || t.buyerId === u.id || t.sellerId === myKey || t.sellerId === u.id);
+      await window.firebaseSaveUserActivity(u.uid, {
+        savedPosts: userSaved,
+        inquiries: userInquiries,
+        transactions: userTransactions
+      });
+    }
+
+    async function hydrateFirebaseDataForUser(user) {
+      if (typeof window.firebaseLoadListings === "function") {
+        const fbListings = await window.firebaseLoadListings();
+        if (Array.isArray(fbListings) && fbListings.length > 0) {
+          fbListings.forEach(item => {
+            const idx = app.listings.findIndex(x => String(x.id) === String(item.id));
+            if (idx >= 0) app.listings[idx] = { ...app.listings[idx], ...item };
+            else app.listings.unshift(item);
+          });
+        }
+      }
+
+      if (user && user.uid && typeof window.firebaseLoadUserActivity === "function") {
+        const act = await window.firebaseLoadUserActivity(user.uid);
+        if (act) {
+          act.savedPosts.forEach(s => {
+            if (!app.savedPosts.some(x => x.userId === s.userId && String(x.listingId) === String(s.listingId))) {
+              app.savedPosts.push(s);
+            }
+          });
+          act.inquiries.forEach(i => {
+            if (!app.inquiries.some(x => String(x.id) === String(i.id))) {
+              app.inquiries.push(i);
+            }
+          });
+          act.transactions.forEach(t => {
+            if (!app.transactions.some(x => String(x.id) === String(t.id))) {
+              app.transactions.push(t);
+            }
+          });
+        }
+      }
+
+      if (app.currentPage === "feed") renderFeedPage();
+      if (app.currentPage === "account") renderAccountPage();
+    }
+
+    function setButtonLoading(btn, isLoading, loadingText = "جاري المعالجة...") {
+      if (!btn) return;
+      if (isLoading) {
+        if (!btn.dataset.originalHtml) btn.dataset.originalHtml = btn.innerHTML;
+        btn.disabled = true;
+        btn.classList.add("is-loading");
+        btn.innerHTML = `<span class="btn-spinner" aria-hidden="true"></span><span>${loadingText}</span>`;
+      } else {
+        btn.disabled = false;
+        btn.classList.remove("is-loading");
+        if (btn.dataset.originalHtml) {
+          btn.innerHTML = btn.dataset.originalHtml;
+        }
+      }
+    }
+
+    function clearLoginInputError() {
+      const errEl = document.getElementById("loginEmailError");
+      if (errEl) {
+        errEl.textContent = "";
+        errEl.classList.add("hidden");
+      }
+    }
+
+    function showLoginInputError(msg) {
+      const errEl = document.getElementById("loginEmailError");
+      if (errEl) {
+        errEl.textContent = msg;
+        errEl.classList.remove("hidden");
+      }
+    }
+
     window.__onFirebaseSessionRestored = function(restoredUser) {
       if (!app.user) {
         enterApp(restoredUser);
@@ -1942,50 +2549,53 @@
       window.__toastTimer = setTimeout(() => el.classList.add("hidden"), 3600);
     }
 
-    function setEnteringAnimation(active, label = "جاري دخول...", sub = "يرجى الانتظار لحظات") {
-      window.__authBusy = Boolean(active);
-      const overlay = document.getElementById("enteringOverlay");
-      const labelEl = document.getElementById("enteringLabel");
-      const subEl = document.getElementById("enteringSub");
-      labelEl.textContent = label;
-      subEl.textContent = sub;
-      overlay.classList.toggle("hidden", !active);
-
-      const loginBtn = document.getElementById("loginSubmitBtn");
-      const regBtn = document.getElementById("registerSubmitBtn");
-      const loginSp = document.getElementById("loginBtnSpinner");
-      const regSp = document.getElementById("registerBtnSpinner");
-      const loginTx = document.getElementById("loginBtnText");
-      const regTx = document.getElementById("registerBtnText");
-
-      if (active) {
-        loginBtn.disabled = true;
-        regBtn.disabled = true;
-        loginSp.classList.remove("hidden");
-        regSp.classList.remove("hidden");
-        loginTx.textContent = label;
-        regTx.textContent = label;
-      } else {
-        loginBtn.disabled = false;
-        regBtn.disabled = false;
-        loginSp.classList.add("hidden");
-        regSp.classList.add("hidden");
-        loginTx.textContent = "دخول إلى المنصة";
-        regTx.textContent = "إنشاء الحساب";
-      }
+    function clearPolicyError(formType) {
+      const errId = formType === "register" ? "regPolicyError" : "loginPolicyError";
+      document.getElementById(errId)?.classList.add("hidden");
     }
 
-    function waitForFirebaseReady(timeoutMs = 5000) {
-      if (window.__firebaseReady && typeof window.firebaseAuthRegister === "function") {
-        return Promise.resolve(true);
+    function checkAuthPolicies(formType) {
+      const isReg = formType === "register";
+      const privChecked = document.getElementById(isReg ? "regPrivacyConsent" : "loginPrivacyConsent")?.checked;
+      const termsChecked = document.getElementById(isReg ? "regTermsConsent" : "loginTermsConsent")?.checked;
+      const errEl = document.getElementById(isReg ? "regPolicyError" : "loginPolicyError");
+      const ok = Boolean(privChecked && termsChecked);
+      errEl?.classList.toggle("hidden", ok);
+      if (!ok) {
+        showToast("يرجى الموافقة على سياسة الخصوصية وشروط الاستخدام أولاً.");
       }
-      return new Promise(resolve => {
-        const timer = setTimeout(() => resolve(false), timeoutMs);
-        window.addEventListener("firebase:ready", () => {
-          clearTimeout(timer);
-          resolve(true);
-        }, { once: true });
-      });
+      return ok;
+    }
+
+    function openPolicyModal(mode = "privacy", formContext = null) {
+      app.policyContextForm = formContext;
+      const titleEl = document.getElementById("policyModalTitle");
+      const acceptBtn = document.getElementById("policyAcceptBtn");
+      titleEl.textContent = mode === "terms"
+        ? "شروط الاستخدام وإخلاء المسؤولية — روافد"
+        : "سياسة الخصوصية وشروط الاستخدام — روافد";
+      acceptBtn.classList.toggle("hidden", !formContext);
+      document.getElementById("policyModal").classList.remove("hidden");
+    }
+
+    function closePolicyModal() {
+      app.policyContextForm = null;
+      document.getElementById("policyModal").classList.add("hidden");
+    }
+
+    function acceptPolicyFromModal() {
+      const ctx = app.policyContextForm;
+      if (ctx === "login") {
+        document.getElementById("loginPrivacyConsent").checked = true;
+        document.getElementById("loginTermsConsent").checked = true;
+        clearPolicyError("login");
+      } else if (ctx === "register") {
+        document.getElementById("regPrivacyConsent").checked = true;
+        document.getElementById("regTermsConsent").checked = true;
+        clearPolicyError("register");
+      }
+      closePolicyModal();
+      showToast("تم تأكيد الموافقة على السياسات.");
     }
 
     function getFriendlyFirebaseError(err) {
@@ -1994,10 +2604,13 @@
       if (code === "auth/invalid-email") return "صيغة البريد الإلكتروني غير صحيحة.";
       if (code === "auth/weak-password") return "كلمة المرور ضعيفة، يجب أن تكون 6 أحرف على الأقل.";
       if (code === "auth/operation-not-allowed") return "يرجى تفعيل Email/Password في Firebase Console.";
-      if (code === "auth/user-not-found" || code === "auth/wrong-password" || code === "auth/invalid-credential") {
-        return "البريد الإلكتروني أو كلمة المرور غير صحيحة.";
+      if (code === "auth/user-not-found" || code === "auth/invalid-credential") {
+        return "هذا البريد الإلكتروني غير مدرج في قائمة Firebase.";
       }
-      if (code === "permission-denied") return "تم إنشاء الحساب ولكن صلاحيات Firestore منعت الحفظ، راجع Rules.";
+      if (code === "auth/wrong-password") {
+        return "كلمة المرور غير صحيحة لهذا البريد الإلكتروني.";
+      }
+      if (code === "permission-denied") return "تم إنشاء الحساب ولكن صلاحيات قاعدة البيانات منعت الحفظ.";
       return err?.message || "حدث خطأ أثناء الاتصال بـ Firebase.";
     }
 
@@ -2054,6 +2667,9 @@
       document.getElementById("tabRegister").classList.toggle("active", tab === "register");
       document.getElementById("loginForm").classList.toggle("hidden", tab !== "login");
       document.getElementById("registerForm").classList.toggle("hidden", tab !== "register");
+      clearPolicyError("login");
+      clearPolicyError("register");
+      clearLoginInputError();
     }
 
     function enterApp(user) {
@@ -2076,53 +2692,60 @@
       setToolbarExpanded(false);
       applyRoleRestrictionsToPublish();
       switchPage("feed");
-      setEnteringAnimation(false);
+      hydrateFirebaseDataForUser(user);
     }
 
     async function handleLogin(e) {
       e.preventDefault();
+      clearLoginInputError();
+      if (!checkAuthPolicies("login")) return;
+
       const id = document.getElementById("loginId").value.trim();
       const pass = document.getElementById("loginPass").value;
+      const loginBtn = document.getElementById("loginSubmitBtn");
+      const consentMeta = {
+        policyAccepted: true,
+        policyAcceptedAt: new Date().toISOString()
+      };
 
       window.__manualAuthAction = true;
-      setEnteringAnimation(true, "جاري دخول...", "التحقق من بيانات الحساب في Firebase");
+      setButtonLoading(loginBtn, true, "جاري الدخول...");
 
       try {
-        await waitForFirebaseReady(5000);
         if (typeof window.firebaseAuthLogin === "function") {
-          const fbUserProfile = await window.firebaseAuthLogin(id, pass);
+          const fbUserProfile = await window.firebaseAuthLogin(id, pass, consentMeta);
           enterApp(fbUserProfile);
           showToast("تم تسجيل الدخول بنجاح.");
           return;
         }
       } catch (fbErr) {
-        const localFound = app.users.find(u => (u.email === id || u.phone === id) && u.pass === pass);
-        if (localFound) {
-          enterApp(localFound);
-          showToast("تم الدخول بحساب تجريبي محلي.");
-          return;
-        }
-        setEnteringAnimation(false);
-        showToast(getFriendlyFirebaseError(fbErr));
+        const errMsg = getFriendlyFirebaseError(fbErr);
+        showLoginInputError(errMsg);
+        showToast(errMsg);
         return;
       } finally {
         window.__manualAuthAction = false;
+        setButtonLoading(loginBtn, false);
       }
 
       const found = app.users.find(u => (u.email === id || u.phone === id) && u.pass === pass);
       if (!found) {
-        setEnteringAnimation(false);
-        showToast("بيانات الدخول غير صحيحة.");
+        showLoginInputError("هذا البريد الإلكتروني غير مدرج في قائمة Firebase.");
+        showToast("هذا البريد الإلكتروني غير مدرج في قائمة Firebase.");
         return;
       }
+      Object.assign(found, consentMeta);
       enterApp(found);
       showToast("تم تسجيل الدخول بنجاح.");
     }
 
     async function handleRegister(e) {
       e.preventDefault();
+      if (!checkAuthPolicies("register")) return;
+
+      const regBtn = document.getElementById("registerSubmitBtn");
       window.__manualAuthAction = true;
-      setEnteringAnimation(true, "جاري دخول...", "إنشاء الحساب وحفظ الملف الشخصي في Firebase");
+      setButtonLoading(regBtn, true, "جاري إنشاء الحساب...");
 
       const profileData = {
         id: Date.now(),
@@ -2136,27 +2759,28 @@
         extra: document.getElementById("regExtraInput") ? document.getElementById("regExtraInput").value.trim() : "",
         photo: "",
         role: "user",
-        status: "مفعل"
+        status: "مفعل",
+        policyAccepted: true,
+        policyAcceptedAt: new Date().toISOString()
       };
       const pass = document.getElementById("regPass").value;
 
       try {
-        await waitForFirebaseReady(5000);
         if (typeof window.firebaseAuthRegister === "function") {
           const createdFbUser = await window.firebaseAuthRegister(profileData, pass);
           app.users.push({ ...createdFbUser, pass });
           document.getElementById("registerForm").reset();
           renderExtraRegisterField();
           enterApp(createdFbUser);
-          showToast("تم إنشاء الحساب وحفظه في Firebase بنجاح.");
+          showToast("تم إنشاء الحساب بنجاح.");
           return;
         }
       } catch (fbErr) {
-        setEnteringAnimation(false);
         showToast(getFriendlyFirebaseError(fbErr));
         return;
       } finally {
         window.__manualAuthAction = false;
+        setButtonLoading(regBtn, false);
       }
 
       const created = { ...profileData, pass };
@@ -2167,22 +2791,15 @@
       showToast("تم إنشاء الحساب بنجاح.");
     }
 
-    function quickLogin(email) {
-      const found = app.users.find(u => u.email === email);
-      if (!found) return;
-      setEnteringAnimation(true, "جاري دخول...", `الدخول كـ ${found.roleType}`);
-      setTimeout(() => {
-        enterApp(found);
-        showToast(`مرحباً ${found.name}`);
-      }, 350);
-    }
-
     async function signOut() {
       setToolbarExpanded(false);
       if (typeof window.firebaseSignOut === "function") {
         await window.firebaseSignOut();
       }
       app.user = null;
+      clearLoginInputError();
+      document.getElementById("loginPrivacyConsent").checked = false;
+      document.getElementById("loginTermsConsent").checked = false;
       document.getElementById("appShell").classList.add("hidden");
       document.getElementById("authGate").classList.remove("hidden");
     }
@@ -2506,11 +3123,12 @@
 
     function renderPostCard(item, opts = {}) {
       const u = app.user;
+      const myKey = getUserKey(u);
       const isRent = item.type === "عقار للكراء";
       const isSale = item.type.includes("للبيع");
       const dealBtnLabel = isSale ? "شراء" : (isRent ? "كراء" : "تأكيد");
-      const isOwner = Boolean(u && item.ownerId === u.id);
-      const isSaved = Boolean(u && app.savedPosts.some(s => s.userId === u.id && s.listingId === item.id));
+      const isOwner = Boolean(u && (item.ownerId === myKey || item.ownerId === u.id));
+      const isSaved = Boolean(u && app.savedPosts.some(s => (s.userId === myKey || s.userId === u.id) && String(s.listingId) === String(item.id)));
 
       const specs = [];
       if (item.area) specs.push(`المساحة: ${item.area}`);
@@ -2533,7 +3151,7 @@
             <svg class="svg-ico svg-ico-sm" viewBox="0 0 24 24"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path></svg>
             <span>${isSaved ? "محفوظ" : "حفظ"}</span>
           </button>
-          ${!isOwner ? `<button type="button" class="btn btn-primary btn-sm" onclick="recordDeal(${item.id})">${dealBtnLabel}</button>` : ""}
+          ${!isOwner ? `<button type="button" class="btn ${isSale ? "btn-buy" : "btn-primary"} btn-sm" onclick="recordDeal(${item.id})">${dealBtnLabel}</button>` : ""}
           <button type="button" class="btn btn-sm" onclick="openPostFullModal(${item.id}, false, true)">استفسار</button>
         `;
       }
@@ -2565,10 +3183,11 @@
     }
 
     function openPostFullModal(listingId, startEdit = false, startInquiry = false) {
-      const item = app.listings.find(x => x.id === listingId);
+      const item = app.listings.find(x => String(x.id) === String(listingId));
       if (!item) return;
 
-      const isOwner = Boolean(app.user && item.ownerId === app.user.id);
+      const myKey = getUserKey(app.user);
+      const isOwner = Boolean(app.user && (item.ownerId === myKey || item.ownerId === app.user.id));
       const isRent = item.type === "عقار للكراء";
 
       document.getElementById("postFullModalTitle").textContent = item.title;
@@ -2576,7 +3195,7 @@
         <img src="${item.photo || PHOTOS.housingSale}" alt="${item.title}" style="width:100%; max-height:250px; object-fit:cover; border-radius:14px; margin-bottom:12px;" />
         <div class="account-info-grid">
           <div class="info-chip"><span>التصنيف</span><strong>${item.type}</strong></div>
-          <div class="info-chip"><span>السعر</span><strong>${Number(item.price || 0).toLocaleString("ar-DZ")} د.ج</strong></div>
+          <div class="info-chip"><span>السعر</span><strong style="color:var(--buy-green-dark);">${Number(item.price || 0).toLocaleString("ar-DZ")} د.ج</strong></div>
           <div class="info-chip"><span>الموقع</span><strong>${item.wilaya} — ${item.commune}</strong></div>
           <div class="info-chip"><span>تاريخ النشر</span><strong>${item.createdAt || "2026-12-08"}</strong></div>
           ${item.area ? `<div class="info-chip"><span>المساحة</span><strong>${item.area}</strong></div>` : ""}
@@ -2585,10 +3204,10 @@
         <p style="margin-top:12px; font-size:0.9rem; color:#334155; background:var(--surface-soft); padding:12px; border-radius:12px; border:1px solid var(--line);">${item.desc}</p>
         <div style="display:flex; gap:8px; flex-wrap:wrap; margin-top:12px;">
           <button type="button" class="btn btn-sm" onclick="toggleSavePost(${item.id}); openPostFullModal(${item.id})">
-            ${app.user && app.savedPosts.some(s => s.userId === app.user.id && s.listingId === item.id) ? "إلغاء الحفظ" : "حفظ المنشور"}
+            ${app.user && app.savedPosts.some(s => (s.userId === myKey || s.userId === app.user.id) && String(s.listingId) === String(item.id)) ? "إلغاء الحفظ" : "حفظ المنشور"}
           </button>
           ${!isOwner ? `
-            <button type="button" class="btn btn-primary btn-sm" onclick="closePostFullModal(); recordDeal(${item.id})">${isRent ? "كراء الآن" : "شراء الآن"}</button>
+            <button type="button" class="btn ${isRent ? "btn-primary" : "btn-buy"} btn-sm" onclick="closePostFullModal(); recordDeal(${item.id})">${isRent ? "كراء الآن" : "شراء الآن"}</button>
             <button type="button" class="btn btn-soft btn-sm" onclick="togglePostInquiryBox(true)">استفسار وتواصل</button>
           ` : `
             <button type="button" class="btn btn-soft btn-sm" onclick="toggleOwnerEditBox(true)">تعديل المنشور</button>
@@ -2629,10 +3248,10 @@
       document.getElementById("postInquiryBox").classList.toggle("hidden", !show);
     }
 
-    function handleOwnerEditPostSave(e) {
+    async function handleOwnerEditPostSave(e) {
       e.preventDefault();
       const id = Number(document.getElementById("ownerEditPostId").value);
-      const item = app.listings.find(x => x.id === id);
+      const item = app.listings.find(x => String(x.id) === String(id));
       if (!item) return;
 
       item.title = document.getElementById("ownerEditTitle").value.trim();
@@ -2640,6 +3259,10 @@
       item.area = document.getElementById("ownerEditArea").value.trim();
       item.specs = document.getElementById("ownerEditSpecs").value.trim();
       item.desc = document.getElementById("ownerEditDesc").value.trim();
+
+      if (typeof window.firebaseSaveListing === "function") {
+        await window.firebaseSaveListing(item);
+      }
 
       closePostFullModal();
       if (app.currentPage === "feed") renderFeedPage();
@@ -2650,7 +3273,7 @@
     async function handlePostInquirySubmit(e) {
       e.preventDefault();
       const listingId = Number(document.getElementById("inqTargetListingId").value);
-      const item = app.listings.find(x => x.id === listingId);
+      const item = app.listings.find(x => String(x.id) === String(listingId));
       const clientName = document.getElementById("inqClientName").value.trim();
       const clientEmail = document.getElementById("inqClientEmail").value.trim();
       const clientPhone = document.getElementById("inqClientPhone").value.trim();
@@ -2675,7 +3298,7 @@
       ].join("\n");
 
       const btn = document.getElementById("inqSubmitBtn");
-      btn.disabled = true;
+      setButtonLoading(btn, true, "جاري الإرسال...");
 
       try {
         const formData = new FormData(e.target);
@@ -2688,15 +3311,16 @@
           throw new Error(data.message || "فشل الإرسال");
         }
       } catch (err) {
-        showToast("تعذر الإرسال عبر الشبكة، تم حفظ الاستفسار محلياً.");
+        showToast("تعذر الإرسال عبر الشبكة، تم حفظ الاستفسار في حسابك.");
       } finally {
-        btn.disabled = false;
+        setButtonLoading(btn, false);
       }
 
       if (app.user) {
+        const myKey = getUserKey(app.user);
         app.inquiries.unshift({
           id: Date.now(),
-          userId: app.user.id,
+          userId: myKey,
           userName: clientName,
           listingId: item.id,
           listingTitle: item.title,
@@ -2706,6 +3330,7 @@
           date: new Date().toISOString().slice(0, 10),
           message: msg
         });
+        await syncActivityToFirebase();
       }
 
       closePostFullModal();
@@ -2713,40 +3338,80 @@
       showToast("تم إرسال استفسارك بنجاح.");
     }
 
-    function toggleSavePost(listingId) {
+    async function toggleSavePost(listingId) {
       if (!app.user) return;
-      const item = app.listings.find(x => x.id === listingId);
+      const myKey = getUserKey(app.user);
+      const item = app.listings.find(x => String(x.id) === String(listingId));
       if (!item) return;
-      const idx = app.savedPosts.findIndex(s => s.userId === app.user.id && s.listingId === listingId);
+      const idx = app.savedPosts.findIndex(s => (s.userId === myKey || s.userId === app.user.id) && String(s.listingId) === String(listingId));
       if (idx >= 0) {
         app.savedPosts.splice(idx, 1);
         showToast("تمت إزالة المنشور من المحفوظات.");
       } else {
-        app.savedPosts.unshift({ id: Date.now(), userId: app.user.id, listingId });
-        showToast("تم حفظ المنشور.");
+        app.savedPosts.unshift({ id: Date.now(), userId: myKey, listingId });
+        showToast("تم حفظ المنشور في حسابك.");
       }
+      await syncActivityToFirebase();
       if (app.currentPage === "feed") renderFeedPage();
       if (app.currentPage === "account") renderAccountPage();
     }
 
-    function unsavePost(listingId) {
+    async function unsavePost(listingId) {
       if (!app.user) return;
-      app.savedPosts = app.savedPosts.filter(s => !(s.userId === app.user.id && s.listingId === listingId));
+      const myKey = getUserKey(app.user);
+      app.savedPosts = app.savedPosts.filter(s => !((s.userId === myKey || s.userId === app.user.id) && String(s.listingId) === String(listingId)));
+      await syncActivityToFirebase();
       renderAccountPage();
       showToast("تم إلغاء الحفظ.");
     }
 
-    function recordDeal(listingId) {
+    async function sendMandatoryDealEmail(tx, item, buyerUser) {
+      const formData = new FormData();
+      formData.append("access_key", WEB3FORMS_ACCESS_KEY);
+      formData.append("subject", `عملية ${tx.txKind} جديدة: ${item.title} (${Number(tx.amount || 0).toLocaleString("ar-DZ")} د.ج)`);
+      formData.append("name", buyerUser.name || "مستخدم روافد");
+      formData.append("email", buyerUser.email || "no-reply@rawafid.dz");
+      formData.append("listing_info", `رقم المنشور: ${item.id} | العنوان: ${item.title} | التصنيف: ${item.type} | السعر: ${Number(tx.amount || 0).toLocaleString("ar-DZ")} د.ج | الموقع: ${tx.region}`);
+      formData.append("message", [
+        `نوع العملية: ${tx.txKind}`,
+        `التاريخ: ${tx.date}`,
+        `--- بيانات المشتري / المستأجر ---`,
+        `الاسم: ${buyerUser.name || ""}`,
+        `البريد الإلكتروني: ${buyerUser.email || ""}`,
+        `رقم الهاتف: ${buyerUser.phone || "غير متوفر"}`,
+        `الولاية والبلدية: ${buyerUser.wilaya || ""} — ${buyerUser.commune || ""}`,
+        `--- بيانات المنشور والبائع ---`,
+        `رقم المنشور: ${item.id}`,
+        `العنوان: ${item.title}`,
+        `التصنيف: ${item.type}`,
+        `المبلغ: ${Number(tx.amount || 0).toLocaleString("ar-DZ")} د.ج`,
+        `الموقع: ${tx.region}`,
+        `اسم البائع/المؤجر: ${item.ownerName || ""}`,
+        `بريد البائع/المؤجر: ${item.ownerEmail || "غير متوفر"}`,
+        `هاتف البائع/المؤجر: ${item.ownerPhone || "غير متوفر"}`
+      ].join("\n"));
+
+      try {
+        const res = await fetch("https://api.web3forms.com/submit", {
+          method: "POST",
+          body: formData
+        });
+        await res.json();
+      } catch (_) {}
+    }
+
+    async function recordDeal(listingId) {
       if (!app.user) return;
-      const item = app.listings.find(x => x.id === listingId);
+      const myKey = getUserKey(app.user);
+      const item = app.listings.find(x => String(x.id) === String(listingId));
       if (!item) return;
 
       const isRent = item.type === "عقار للكراء";
       const txKind = isRent ? "كراء" : "شراء";
 
-      app.transactions.unshift({
+      const tx = {
         id: Date.now(),
-        buyerId: app.user.id,
+        buyerId: myKey,
         buyerName: app.user.name,
         sellerId: item.ownerId,
         sellerName: item.ownerName,
@@ -2758,16 +3423,22 @@
         amount: item.price,
         region: `${item.wilaya} — ${item.commune}`,
         date: new Date().toISOString().slice(0, 10)
-      });
+      };
+
+      app.transactions.unshift(tx);
 
       if (!isRent && item.type.includes("للبيع")) {
         app.lastActionTrigger = { title: item.title };
         app.postDealFilter = "all";
       }
 
+      /* حفظ العملية في Firebase وإرسال تفاصيلها إجبارياً عبر Web3Forms */
+      await syncActivityToFirebase();
+      await sendMandatoryDealEmail(tx, item, app.user);
+
       if (app.currentPage === "feed") renderFeedPage();
       if (app.currentPage === "account") renderAccountPage();
-      showToast(`تم تسجيل عملية ${txKind} بنجاح.`);
+      showToast(`تم تسجيل عملية ${txKind} وإرسال التفاصيل بنجاح.`);
     }
 
     function setPostDealFilter(mode) {
@@ -2820,8 +3491,9 @@
     function renderAccountPage() {
       const u = app.user;
       if (!u) return;
+      const myKey = getUserKey(u);
 
-      const avatarUrl = u.photo || `https://ui-avatars.com/api/?name=${encodeURIComponent(u.name)}&background=0f766e&color=ffffff&bold=true`;
+      const avatarUrl = u.photo || `https://ui-avatars.com/api/?name=${encodeURIComponent(u.name)}&background=1e3a5f&color=ffffff&bold=true`;
       document.getElementById("accountAvatarImg").src = avatarUrl;
       document.getElementById("accountHeroName").textContent = u.name;
       document.getElementById("accountHeroSub").textContent = `${u.roleType} • ${u.wilaya} — ${u.commune}`;
@@ -2841,18 +3513,18 @@
 
       if (!isOrdinary) return;
 
-      const myPosts = app.listings.filter(x => x.ownerId === u.id);
+      const myPosts = app.listings.filter(x => x.ownerId === myKey || x.ownerId === u.id);
       document.getElementById("accMyPostsGrid").innerHTML = myPosts.length
         ? myPosts.map(ad => renderPostCard(ad, { ownerCard: true })).join("")
         : '<div class="notice-bar">لا توجد منشورات منشورة في حسابك بعد.</div>';
 
-      const savedIds = app.savedPosts.filter(s => s.userId === u.id).map(s => s.listingId);
-      const savedItems = app.listings.filter(x => savedIds.includes(x.id));
+      const savedIds = app.savedPosts.filter(s => s.userId === myKey || s.userId === u.id).map(s => String(s.listingId));
+      const savedItems = app.listings.filter(x => savedIds.includes(String(x.id)));
       document.getElementById("accSavedGrid").innerHTML = savedItems.length
         ? savedItems.map(item => renderPostCard(item, { savedCard: true })).join("")
         : '<div class="notice-bar">لا توجد منشورات محفوظة بعد.</div>';
 
-      const myInquiries = app.inquiries.filter(i => i.userId === u.id);
+      const myInquiries = app.inquiries.filter(i => i.userId === myKey || i.userId === u.id);
       document.getElementById("accInquiriesGrid").innerHTML = myInquiries.length
         ? myInquiries.map(inq => `
             <article class="item-card">
@@ -2877,18 +3549,18 @@
           `).join("")
         : '<div class="notice-bar">لا توجد استفسارات أو تواصلات مسجلة بعد.</div>';
 
-      const purchases = app.transactions.filter(t => t.buyerId === u.id && t.txKind === "شراء");
+      const purchases = app.transactions.filter(t => (t.buyerId === myKey || t.buyerId === u.id) && t.txKind === "شراء");
       document.getElementById("accPurchasesGrid").innerHTML = purchases.length
         ? purchases.map(tx => renderDealCard(tx, "شراء")).join("")
         : '<div class="notice-bar">لا توجد مشتريات مسجلة بعد.</div>';
 
-      const sales = app.transactions.filter(t => t.sellerId === u.id && t.itemType.includes("للبيع"));
+      const sales = app.transactions.filter(t => (t.sellerId === myKey || t.sellerId === u.id) && t.itemType.includes("للبيع"));
       document.getElementById("accSalesGrid").innerHTML = sales.length
         ? sales.map(tx => renderDealCard(tx, "بيع")).join("")
         : '<div class="notice-bar">لا توجد مبيعات مسجلة بعد.</div>';
 
-      const rentedIn = app.transactions.filter(t => t.buyerId === u.id && t.txKind === "كراء");
-      const leasedOut = app.transactions.filter(t => t.sellerId === u.id && t.itemType.includes("للكراء"));
+      const rentedIn = app.transactions.filter(t => (t.buyerId === myKey || t.buyerId === u.id) && t.txKind === "كراء");
+      const leasedOut = app.transactions.filter(t => (t.sellerId === myKey || t.sellerId === u.id) && t.itemType.includes("للكراء"));
 
       document.getElementById("accRentedInGrid").innerHTML = rentedIn.length
         ? rentedIn.map(tx => renderDealCard(tx, "استئجار")).join("")
@@ -2933,6 +3605,7 @@
       populateCommunes("editAccWilaya", "editAccCommune");
       document.getElementById("editAccCommune").value = u.commune;
       document.getElementById("editAccExtra").value = u.extra || "";
+      document.getElementById("editAccPolicyConsent").checked = u.policyAccepted !== false;
       document.getElementById("accountSettingsModal").classList.remove("hidden");
     }
 
@@ -2944,6 +3617,10 @@
       e.preventDefault();
       const u = app.user;
       if (!u) return;
+      if (!document.getElementById("editAccPolicyConsent").checked) {
+        showToast("يرجى تأكيد الموافقة على السياسات.");
+        return;
+      }
       u.name = document.getElementById("editAccName").value.trim();
       u.photo = document.getElementById("editAccPhoto").value.trim();
       u.email = document.getElementById("editAccEmail").value.trim();
@@ -2951,6 +3628,8 @@
       u.wilaya = document.getElementById("editAccWilaya").value;
       u.commune = document.getElementById("editAccCommune").value;
       u.extra = document.getElementById("editAccExtra").value.trim();
+      u.policyAccepted = true;
+      u.policyAcceptedAt = new Date().toISOString();
 
       if (u.uid && typeof window.firebaseSaveUserProfile === "function") {
         try {
@@ -2961,7 +3640,9 @@
             phone: u.phone,
             wilaya: u.wilaya,
             commune: u.commune,
-            extra: u.extra
+            extra: u.extra,
+            policyAccepted: true,
+            policyAcceptedAt: u.policyAcceptedAt
           });
         } catch (_) {}
       }
@@ -3040,9 +3721,10 @@
       }
     }
 
-    function handlePublishSubmit(e) {
+    async function handlePublishSubmit(e) {
       e.preventDefault();
       if (!app.user) return;
+      const myKey = getUserKey(app.user);
       const isOrdinary = app.user.roleType === "مستخدم عادي";
       const allowedOrdinary = ["أرض للبيع", "منزل للبيع", "شقة للبيع", "محل للبيع", "عقار للكراء"];
 
@@ -3076,9 +3758,9 @@
             ? PHOTOS.materials
             : PHOTOS.housingSale;
 
-      app.listings.unshift({
+      const newListing = {
         id: Date.now(),
-        ownerId: app.user.id,
+        ownerId: myKey,
         ownerName: app.user.name,
         ownerPhone: app.user.phone,
         ownerEmail: app.user.email,
@@ -3096,17 +3778,26 @@
         createdAt: new Date().toISOString().slice(0, 10),
         isRequest: false,
         photo: firstPhoto || fallbackPhoto
-      });
+      };
+
+      app.listings.unshift(newListing);
+      if (typeof window.firebaseSaveListing === "function") {
+        await window.firebaseSaveListing(newListing);
+      }
 
       e.target.reset();
       if (isOrdinary) syncEstateFormOptions();
       switchPage("feed");
-      showToast("تم نشر الإعلان العقاري بنجاح.");
+      showToast("تم نشر الإعلان العقاري وحفظه بنجاح.");
     }
 
-    function deleteListing(listingId) {
-      app.listings = app.listings.filter(x => x.id !== listingId);
-      app.savedPosts = app.savedPosts.filter(s => s.listingId !== listingId);
+    async function deleteListing(listingId) {
+      app.listings = app.listings.filter(x => String(x.id) !== String(listingId));
+      app.savedPosts = app.savedPosts.filter(s => String(s.listingId) !== String(listingId));
+      if (typeof window.firebaseDeleteListing === "function") {
+        await window.firebaseDeleteListing(listingId);
+      }
+      await syncActivityToFirebase();
       if (app.currentPage === "account") renderAccountPage();
       if (app.currentPage === "feed") renderFeedPage();
       showToast("تم حذف المنشور.");
@@ -3118,6 +3809,7 @@
           <td>${u.name}</td>
           <td>${u.roleType}</td>
           <td>${u.wilaya} — ${u.commune}</td>
+          <td>${u.policyAccepted === false ? "غير مؤكد" : "موافق"}</td>
           <td><span class="badge badge-ok">${u.status}</span></td>
         </tr>
       `).join("");
