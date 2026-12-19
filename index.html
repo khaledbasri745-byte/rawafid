@@ -1,4 +1,4 @@
-here<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
   <meta charset="UTF-8" />
@@ -497,6 +497,22 @@ here<!DOCTYPE html>
       background: var(--surface-soft);
       transform: translateY(-2px);
       box-shadow: 0 6px 16px rgba(15, 37, 64, 0.12);
+    }
+
+    .btn-close-red {
+      background: linear-gradient(135deg, #dc2626 0%, #991b1b 100%) !important;
+      border-color: #991b1b !important;
+      color: #ffffff !important;
+      min-width: 34px;
+      height: 34px;
+      padding: 0 10px !important;
+      font-size: 1.08rem !important;
+      line-height: 1 !important;
+    }
+
+    .btn-close-red:hover:not(:disabled) {
+      background: linear-gradient(135deg, #ef4444 0%, #7f1d1d 100%) !important;
+      box-shadow: 0 6px 16px rgba(153, 27, 27, 0.34) !important;
     }
 
     .btn-primary {
@@ -1651,7 +1667,7 @@ here<!DOCTYPE html>
     <div class="modal-card">
       <div class="modal-head">
         <h3 id="policyModalTitle" style="font-size:1.08rem; font-weight:800; color:var(--brand-dark);">سياسة الخصوصية وشروط الاستخدام</h3>
-        <button type="button" class="btn btn-sm" onclick="closePolicyModal()">×</button>
+        <button type="button" class="btn btn-sm btn-close-red" aria-label="إغلاق" onclick="closePolicyModal()">×</button>
       </div>
 
       <div id="policyModalBody" class="policy-content">
@@ -1675,7 +1691,7 @@ here<!DOCTYPE html>
       </div>
 
       <div class="modal-foot">
-        <button type="button" class="btn btn-sm" onclick="closePolicyModal()">×</button>
+        <button type="button" class="btn btn-sm btn-close-red" aria-label="إغلاق" onclick="closePolicyModal()">×</button>
         <button type="button" id="policyAcceptBtn" class="btn btn-primary btn-sm hidden" onclick="acceptPolicyFromModal()">أوافق على السياسات</button>
       </div>
     </div>
@@ -1686,7 +1702,7 @@ here<!DOCTYPE html>
     <div class="modal-card">
       <div class="modal-head">
         <h3 id="searchModalTitle" style="font-size:1.08rem; font-weight:800; color:var(--brand-dark);">البحث والتصفية</h3>
-        <button type="button" class="btn btn-sm" onclick="closeSearchFilterModal()">×</button>
+        <button type="button" class="btn btn-sm btn-close-red" aria-label="إغلاق" onclick="closeSearchFilterModal()">×</button>
       </div>
 
       <div class="field">
@@ -1725,7 +1741,7 @@ here<!DOCTYPE html>
     <div class="modal-card" style="max-width:540px;">
       <div class="modal-head">
         <h3 id="subChoiceTitle" style="font-size:1.02rem; font-weight:800; color:var(--brand-dark);"></h3>
-        <button type="button" class="btn btn-sm" onclick="closeSubChoiceModal()">×</button>
+        <button type="button" class="btn btn-sm btn-close-red" aria-label="إغلاق" onclick="closeSubChoiceModal()">×</button>
       </div>
       <div id="subChoiceBody"></div>
       <div class="modal-foot">
@@ -1739,7 +1755,7 @@ here<!DOCTYPE html>
     <div class="modal-card">
       <div class="modal-head">
         <h3 id="accSettingsTitle" style="font-size:1.06rem; font-weight:800; color:var(--brand-dark);">إعدادات الحساب</h3>
-        <button type="button" class="btn btn-sm" onclick="closeAccountSettingsModal()">×</button>
+        <button type="button" class="btn btn-sm btn-close-red" aria-label="إغلاق" onclick="closeAccountSettingsModal()">×</button>
       </div>
       <form id="saveAccountSettingsForm" onsubmit="handleSaveAccountSettings(event)">
         <div class="grid-2">
@@ -1794,7 +1810,7 @@ here<!DOCTYPE html>
     <div class="modal-card">
       <div class="modal-head">
         <h3 id="postFullModalTitle" style="font-size:1.08rem; font-weight:800; color:var(--brand-dark);">تفاصيل المنشور</h3>
-        <button type="button" class="btn btn-sm" onclick="closePostFullModal()">×</button>
+        <button type="button" class="btn btn-sm btn-close-red" aria-label="إغلاق" onclick="closePostFullModal()">×</button>
       </div>
       <div id="postFullModalContent"></div>
 
